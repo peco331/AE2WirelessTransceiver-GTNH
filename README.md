@@ -24,8 +24,9 @@ GT New Horizons 的 ME 无线连接方块。设成同一个**频率名**的收�
 | 2.8.4 | 1.2.1-gtnh2.8.4 | [![v1.2.1-gtnh2.8.4](https://img.shields.io/badge/release-v1.2.1--gtnh2.8.4-orange)](https://github.com/peco331/AE2WirelessTransceiver-GTNH/releases/tag/v1.2.1-gtnh2.8.4) | ✔️ |
 | 2.9.0-RC1 | 1.2.1 | [![Latest](https://img.shields.io/github/v/release/peco331/AE2WirelessTransceiver-GTNH)](https://github.com/peco331/AE2WirelessTransceiver-GTNH/releases/latest) | ✔️ |
 | 2.9.0 | 1.2.1 | [![Latest](https://img.shields.io/github/v/release/peco331/AE2WirelessTransceiver-GTNH)](https://github.com/peco331/AE2WirelessTransceiver-GTNH/releases/latest) | ✔️ |
+| 2.9.2 | 1.2.1 | [![Latest](https://img.shields.io/github/v/release/peco331/AE2WirelessTransceiver-GTNH)](https://github.com/peco331/AE2WirelessTransceiver-GTNH/releases/latest) | ✔️ |
 
-GTNH 2.9.1 / 2.9.2（AE2 `rv3-beta-1104-GTNH`）已完成 AE2 钩子兼容检查，游戏内实测待补充。
+GTNH 2.9.1 已完成 AE2 钩子兼容检查。
 
 
 ## 安装
@@ -102,7 +103,7 @@ GTNH 2.9.1 / 2.9.2（AE2 `rv3-beta-1104-GTNH`）已完成 AE2 钩子兼容检查
 
 ## English
 
-A wireless ME connector for GT New Horizons (Minecraft 1.7.10). Supports GTNH 2.8.4 (`1.2.1-gtnh2.8.4`), 2.9.0-RC1 and 2.9.0 (`1.2.1`). Hook compatibility has been checked for GTNH 2.9.1 / 2.9.2 (AE2 `rv3-beta-1104-GTNH`), pending in-game verification.
+A wireless ME connector for GT New Horizons (Minecraft 1.7.10). Supports GTNH 2.8.4 (`1.2.1-gtnh2.8.4`), 2.9.0-RC1, 2.9.0 and 2.9.2 (`1.2.1`). Hook compatibility has been checked for GTNH 2.9.1.
 
 ### Features
 
